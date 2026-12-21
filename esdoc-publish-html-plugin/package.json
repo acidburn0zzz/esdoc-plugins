@@ -15,7 +15,7 @@
     "escape-html": "1.0.3",
     "babel-generator": "6.11.4",
     "ice-cap": "0.0.4",
-    "marked": "0.3.19",
+    "marked": "4.0.10",
     "taffydb": "2.7.2"
   },
   "devDependencies": {
@@ -33,7 +33,7 @@
     "esdoc-type-inference-plugin": "^1.0.1",
     "esdoc-undocumented-identifier-plugin": "^1.0.0",
     "esdoc-unexported-identifier-plugin": "^1.0.0",
-    "mocha": "2.5.3"
+    "mocha": "12.0.3"
   },
   "engines": {
     "node": ">= 6.0.0"
